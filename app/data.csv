@@ -1,0 +1,25 @@
+sentence,label
+this course is very good,1
+i like this session,1
+transformer concept is excellent,1
+teaching is very clear,1
+this class is helpful,1
+i enjoyed the lecture,1
+this lecture is excellent,1
+session was very useful,1
+this topic is interesting,1
+i understood the concept,1
+teacher explained very well,1
+this course is amazing,1
+this course is boring,0
+i did not understand,0
+session was confusing,0
+teaching is not clear,0
+this class is difficult,0
+i did not like the lecture,0
+this topic is hard,0
+lecture was not useful,0
+i am confused,0
+teacher did not explain well,0
+this session is bad,0
+course was difficult,0
